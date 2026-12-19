@@ -1,0 +1,41 @@
+Package: ggelato
+Type: Package
+Title: Grammar of Graphics for Exploring and Layering Aggregated Time
+        Series
+Description: Interactive graphics for hierarchical and grouped time.
+Version: 0.1.0
+Authors@R: c(
+    person("Minh", "Nguyen", email = "minh.nguyen11@monash.edu",
+           role = c("aut", "cre"), comment = c(ORCID = "0009-0003-4630-8414")),
+    person("Di", "Cook", email = "dicook@monash.edu",
+           role = "aut", comment = c(ORCID = "0000-0002-3813-7155")),
+    person("Tim", "Dwyer", email = "tim.dwyer@monash.edu",
+           role = "aut", comment = c(ORCID = "0000-0002-9076-9571")),
+    person("Mike", "Bostock", role = c("ctb", "cph"),
+           comment = "D3.js library"),
+    person("Chart.js contributors", role = c("ctb", "cph"),
+           comment = "Chart.js library")
+  )
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports: grDevices, highcharter, htmltools, htmlwidgets, rlang, stats,
+        utils
+Suggests: fabletools, feasts, ggplot2, knitr, plotly, quarto, testthat
+        (>= 3.0.0), tsibble, dplyr, shiny
+Depends: R (>= 4.1.0)
+VignetteBuilder: quarto
+Config/roxygen2/version: 8.1.0
+Config/testthat/edition: 3
+Config/Needs/website: rmarkdown
+URL: https://yvesypher.github.io/ggelato/
+NeedsCompilation: no
+Packaged: 2026-11-25 03:20:51 UTC; xngu0008
+Author: Minh Nguyen [aut, cre] (ORCID: <https://orcid.org/0009-0003-4630-8414>),
+  Di Cook [aut] (ORCID: <https://orcid.org/0000-0002-3813-7155>),
+  Tim Dwyer [aut] (ORCID: <https://orcid.org/0000-0002-9076-9571>),
+  Mike Bostock [ctb, cph] (D3.js library),
+  Chart.js contributors [ctb, cph] (Chart.js library)
+Maintainer: Minh Nguyen <minh.nguyen11@monash.edu>
+Repository: CRAN
+Date/Publication: 2026-12-19 17:10:02 UTC
